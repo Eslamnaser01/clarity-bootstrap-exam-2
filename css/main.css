@@ -1,0 +1,92 @@
+
+
+
+img{
+    width: 80%;
+}
+
+
+ .nav-icon{
+    width: 40px;
+    background-color: orangered;
+    border-radius: 10px;
+text-align: center;
+transform: translate(-50%);
+color: white;
+
+}
+
+
+nav .nav-icon i{
+padding-top: 10px;
+}
+
+
+
+
+.start{
+    padding-top: 100px;
+background-color:  oklch(98% .016 73.684);
+
+
+}
+
+.Services{
+    padding-top: 50px;
+}
+
+
+.skils{
+
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+
+
+.skils .skils-icon{
+width:50px ;
+height: 50px;
+background-color: orangered;
+color: white;
+border-radius: 10px;
+padding: 10px;
+}
+
+
+
+.Technology{
+margin: auto;
+    width: 30%;
+    border: 2px solid black;
+    border-radius: 20px;
+}
+
+
+.my-clint{
+background-color: oklch(98% .016 73.684);
+height: 550px;
+}
+
+.my-clint .carousel-inner img{
+
+    height: 300px;
+    object-fit: cover;
+    
+}
+
+.carousel-inner{
+    border-radius: 20px;
+}
+
+.my-clint .carousel-indicators  button{
+width: 10px;
+height: 10px;
+border-radius: 50%;
+background-color: gray;
+}
+
+
+.carousel-indicators{
+    top: 110%;
+}
